@@ -1,5 +1,5 @@
 /* Service worker — permite abrir la app sin internet (con los últimos datos guardados). */
-var CACHE = 'sap-palopo-v1';
+var CACHE = 'sap-palopo-v2';
 var CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 var LIBS = /cdnjs\.cloudflare\.com|cdn\.jsdelivr\.net|unpkg\.com|cdn\.sheetjs\.com|fonts\.(googleapis|gstatic)\.com/;
 
